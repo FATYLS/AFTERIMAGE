@@ -1,0 +1,104 @@
+{
+  "hero": {
+    "file": "hero.jpg",
+    "ratio": "16/9",
+    "alt": "Un mannequin en long manteau os traverse un grand espace de béton, sa silhouette laisse une traînée floue derrière lui.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205516_b2c1b7a1-16e8-43aa-a50b-10392e06eae1.png"
+  },
+  "campaign-1": {
+    "file": "campaign-1.jpg",
+    "ratio": "3/4",
+    "alt": "Un mannequin tourne sur lui-même en costume graphite et pull cobalt, la veste s'ouvre en double exposition.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205613_3e667e68-21f3-441a-8190-50dc15b0f206.png"
+  },
+  "campaign-2": {
+    "file": "campaign-2.jpg",
+    "ratio": "3/4",
+    "alt": "Un mannequin saute sur un toit de Paris au crépuscule, en veste technique noire et pantalon écru.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205517_409f6607-0647-457b-8129-ba8b3d8a0cb9.png"
+  },
+  "campaign-3": {
+    "file": "campaign-3.jpg",
+    "ratio": "3/4",
+    "alt": "Deux mannequins se croisent dans un escalier blanc, leurs silhouettes floues se superposent.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205612_4dbf2344-43b5-4707-b53f-2e554a029a2d.png"
+  },
+  "campaign-4": {
+    "file": "campaign-4.jpg",
+    "ratio": "3/4",
+    "alt": "Gros plan d'un mannequin qui tourne la tête, trois profils transparents se superposent.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205613_77961550-ef9b-4473-a36f-2468d45ef010.png"
+  },
+  "look-1": {
+    "file": "look-1.jpg",
+    "ratio": "2/3",
+    "alt": "Look 01 : trench oversize os sur pantalon large graphite, en studio blanc avec une grande ombre portée.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205613_ca6dc62a-c7bc-4ab7-8f87-d8c924ee708c.png"
+  },
+  "look-2": {
+    "file": "look-2.jpg",
+    "ratio": "2/3",
+    "alt": "Look 02 : pull côtelé cobalt, pantalon large écru et cabas en toile, contre un mur de béton clair.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205517_331e10d5-296c-438b-98af-81ce4203a5aa.png"
+  },
+  "look-3": {
+    "file": "look-3.jpg",
+    "ratio": "2/3",
+    "alt": "Look 03 : veste technique noire, jupe plissée graphite et bottes noires, assis sur un socle blanc.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205518_ce8ae237-2033-41eb-a792-922efd2b7843.png"
+  },
+  "people-1": {
+    "file": "people-1.jpg",
+    "ratio": "3/4",
+    "alt": "Portrait d'Inès, cheveux courts, chemise écru, dans une rue de Paris.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205648_a6146761-c1df-419a-9d9e-c4839970e519.png"
+  },
+  "people-2": {
+    "file": "people-2.jpg",
+    "ratio": "3/4",
+    "alt": "Portrait de Malik, barbe courte, manteau en laine graphite, assis en terrasse.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205649_2c941f3a-cd7a-4c64-823c-5b3703a1cf95.png"
+  },
+  "people-3": {
+    "file": "people-3.jpg",
+    "ratio": "3/4",
+    "alt": "Portrait d'Odile, cheveux argentés, pull cobalt, qui rit devant un mur de pierre.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205649_c322f7f3-6c11-43fc-af5f-5433a92f482d.png"
+  },
+  "product-coat": {
+    "file": "product-coat.jpg",
+    "ratio": "3/4",
+    "alt": "Trace Coat : trench oversize en coton, couleur os.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205649_aab9aa00-152b-404b-81d8-4f87804cdaa0.png"
+  },
+  "product-trouser": {
+    "file": "product-trouser.jpg",
+    "ratio": "3/4",
+    "alt": "Drift Trouser : pantalon large plissé en laine, couleur graphite.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205734_cb051c46-36a5-4e26-ad03-4a57a809749b.png"
+  },
+  "product-knit": {
+    "file": "product-knit.jpg",
+    "ratio": "3/4",
+    "alt": "Afterglow Knit : pull côtelé épais, couleur cobalt.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205735_0c81e0ee-d9ee-41fb-8db0-b0036e96665f.png"
+  },
+  "product-jacket": {
+    "file": "product-jacket.jpg",
+    "ratio": "3/4",
+    "alt": "Shutter Jacket : veste technique mate à col montant, couleur noire.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205734_df8cda10-aaae-4151-9367-60c0dd9c6358.png"
+  },
+  "product-shirt": {
+    "file": "product-shirt.jpg",
+    "ratio": "3/4",
+    "alt": "Exposure Shirt : chemise oversize en popeline à col montant, couleur écru.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205734_cea5664f-1fc5-4ee2-94e0-f60812b7cd51.png"
+  },
+  "product-tote": {
+    "file": "product-tote.jpg",
+    "ratio": "3/4",
+    "alt": "Still Tote : grand cabas en toile épaisse, couleur os.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_205835_f0b6b6c7-3880-48df-812d-b30e27e13500.png"
+  }
+}

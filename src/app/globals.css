@@ -1,0 +1,252 @@
+@import "tailwindcss";
+
+/* AFTERIMAGE : os, encre, graphite et un seul bleu cobalt — la « trace » laissée par le mouvement. */
+@theme {
+  --color-bone: #ece9e2;
+  --color-paper: #f6f4ef;
+  --color-stone: #e6e3dc;
+  --color-ink: #0e0e0e;
+  --color-graphite: #5e5b55;
+  --color-cobalt: #2c3fd6;
+  --font-sans: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+}
+
+@utility gutter {
+  padding-inline: max(4vw, 16px);
+}
+
+@layer base {
+  * {
+    min-width: 0;
+  }
+  html {
+    scroll-padding-top: 80px;
+  }
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+  body {
+    @apply bg-bone text-ink font-sans antialiased;
+    font-size: 16px;
+    line-height: 1.55;
+    overflow-x: clip;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-cobalt);
+    outline-offset: 3px;
+  }
+  [hidden] {
+    display: none !important;
+  }
+}
+
+@layer components {
+  /* Titres : Archivo très condensée, en capitales. La largeur (axe wdth) est pilotée par --wdth. */
+  .display {
+    font-family: var(--font-sans);
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 0.86;
+    letter-spacing: -0.01em;
+    font-variation-settings: "wdth" var(--wdth, 62);
+  }
+  .serif {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .line {
+    display: block;
+    overflow: hidden;
+    padding-bottom: 0.04em;
+  }
+  .line > span {
+    display: block;
+  }
+
+  /* Effet « afterimage » au survol : une copie bleutée de l'image glisse derrière. */
+  .ghost-frame {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .ghost-frame .ghost {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    mix-blend-mode: multiply;
+    filter: grayscale(1) sepia(1) hue-rotate(190deg) saturate(5);
+    transform: translate(0, 0);
+    transition: opacity 0.5s, transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+    pointer-events: none;
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .ghost-frame:hover .ghost,
+    a:focus-visible .ghost-frame .ghost {
+      opacity: 0.55;
+      transform: translate(14px, -10px);
+    }
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 0 24px;
+    background: var(--color-ink);
+    color: var(--color-bone);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.25s;
+  }
+  .btn:hover {
+    background: var(--color-cobalt);
+  }
+  .btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .chip {
+    min-width: 44px;
+    min-height: 40px;
+    padding: 0 10px;
+    border: 1px solid rgb(14 14 14 / 0.25);
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+  }
+  .chip:hover {
+    border-color: var(--color-ink);
+  }
+  .chip[aria-pressed="true"],
+  .chip[aria-checked="true"] {
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-bone);
+  }
+
+  /* Loader : affiché seulement au premier passage, avec JavaScript et sans « réduire les animations ». */
+  .loader {
+    display: none;
+  }
+  html.js:not(.seen) .loader {
+    display: flex;
+  }
+
+  /* Campagne : en grille par défaut, empilée et épinglée au scroll quand le JS l'active. */
+  .campaign-frames {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .campaign-frame {
+    position: relative;
+  }
+  .campaign.is-stacked .campaign-frames {
+    display: block;
+    position: relative;
+    height: min(78svh, 900px);
+    width: auto;
+    aspect-ratio: 3 / 4;
+    margin-inline: auto;
+  }
+  .campaign.is-stacked .campaign-frame {
+    position: absolute;
+    inset: 0;
+    will-change: clip-path, transform, filter;
+  }
+
+  /* The Motion : couche nette révélée autour du point de mise au point. */
+  .focus-stage {
+    --x: 50%;
+    --y: 45%;
+    --r: clamp(110px, 16vw, 220px);
+    --blur: 22px;
+  }
+  .focus-stage .blurred {
+    filter: blur(var(--blur));
+    transform: scale(1.06);
+  }
+  .focus-stage .sharp {
+    -webkit-mask-image: radial-gradient(circle var(--r) at var(--x) var(--y), #000 55%, transparent 100%);
+    mask-image: radial-gradient(circle var(--r) at var(--x) var(--y), #000 55%, transparent 100%);
+  }
+
+  /* Lookbook : défilement horizontal natif, épinglé par GSAP sur grand écran. */
+  .lookbook-track {
+    display: flex;
+    gap: clamp(16px, 2vw, 32px);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .lookbook-track::-webkit-scrollbar {
+    display: none;
+  }
+  .lookbook-track > * {
+    scroll-snap-align: start;
+    flex: none;
+  }
+  .lookbook.is-pinned .lookbook-track {
+    overflow: visible;
+    scroll-snap-type: none;
+    width: max-content;
+  }
+
+  .trail-item {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: clamp(120px, 12vw, 190px);
+    aspect-ratio: 3 / 4;
+    opacity: 0;
+    pointer-events: none;
+    will-change: transform, opacity;
+  }
+}
+
+/* État de départ du hero, posé avant l'hydratation pour éviter tout flash. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .hero-line > span {
+    transform: translateY(105%);
+  }
+  html.js .hero-fade {
+    opacity: 0;
+  }
+  html.js .hero-photo {
+    transform: scale(1.12);
+    filter: blur(14px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js .loader {
+    display: none;
+  }
+  .btn,
+  .chip {
+    transition: none;
+  }
+}
